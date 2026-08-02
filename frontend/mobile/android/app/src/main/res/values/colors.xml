@@ -1,0 +1,4 @@
+<resources>
+    <!-- Dark tile colour of the MyExpense logo; behind the adaptive icon and the launch splash. -->
+    <color name="brand_background">#000104</color>
+</resources>

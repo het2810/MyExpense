@@ -1,0 +1,12 @@
+<resources>
+
+    <!-- Android 12+ system splash: black screen and icon backdrop instead of the default
+         white circle behind the launcher icon. Otherwise identical to values/styles.xml. -->
+    <style name="AppTheme" parent="Theme.AppCompat.DayNight.NoActionBar">
+        <item name="android:editTextBackground">@drawable/rn_edit_text_material</item>
+        <item name="android:windowSplashScreenBackground">@color/brand_background</item>
+        <item name="android:windowSplashScreenIconBackgroundColor">@color/brand_background</item>
+        <item name="android:windowBackground">@color/brand_background</item>
+    </style>
+
+</resources>
